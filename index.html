@@ -23,6 +23,14 @@
   h2, summary { font-size: 18px; font-weight: 700; color: #4a1626; margin: 28px 0 10px; }
   summary { cursor: pointer; }
   h3 { font-size: 13px; color: #6b657a; border-left: 3px solid #c4a050; padding-left: 9px; margin: 18px 0 8px; }
+  .rend { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 12px; }
+  .rend figure { margin: 0; background: #fff; border: 1px solid #e6ded0; border-radius: 12px; overflow: hidden; }
+  .rend img { width: 100%; display: block; aspect-ratio: 16/10; object-fit: cover; }
+  .rend figcaption { padding: 8px 12px 10px; display: flex; flex-direction: column; font-size: 13px; color: #6b657a; }
+  .rend figcaption b { color: #4a1626; font-size: 14px; }
+  #vr { position: fixed; inset: 0; background: rgba(15,12,12,.93); display: none; align-items: center; justify-content: center; flex-direction: column; z-index: 50; }
+  #vr.on { display: flex; } #vr img { max-width: 96vw; max-height: 86vh; border-radius: 6px; } #vr p { color: #f7f2e9; margin: 10px 0 0; font-size: 14px; }
+  #vr button { position: absolute; top: 12px; right: 16px; font-size: 28px; background: none; border: 0; color: #fff; cursor: pointer; }
   video { width: 100%; border-radius: 10px; background: #000; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: 12px; }
   .doc { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; background: #fff; border: 1px solid #e6ded0; border-radius: 12px; padding: 13px 15px; }
@@ -52,9 +60,27 @@
     <a class="principal" href="Tailletique_todos_los_planos_y_redes.pdf" target="_blank">📐 Todos los planos y redes (PDF)</a>
     <a href="visor-3d/" target="_blank">🏙️ Visor 3D</a>
     <a href="planos-ilustrados/" target="_blank">🎨 Planos ilustrados</a>
+    <a href="#renders">🖼️ Renders</a>
     <a href="#video">▶️ Video</a>
   </div>
-  <nav><a href="#video">Video</a><a href="#analisis">Análisis de sitio</a><a href="#proyecto">Proyecto vigente</a><a href="#sustentabilidad">Sustentabilidad</a><a href="#materiales">Materiales</a></nav>
+  <nav><a href="#renders">Renders</a><a href="#video">Video</a><a href="#analisis">Análisis de sitio</a><a href="#proyecto">Proyecto vigente</a><a href="#sustentabilidad">Sustentabilidad</a><a href="#materiales">Materiales</a></nav>
+  <section id="renders">
+    <h2>Renders</h2>
+    <div class="rend"><figure><a href="img/renders/r1.jpg" data-t="Fachada poniente"><img src="img/renders/r1_m.jpg" alt="Fachada poniente" loading="lazy"></a><figcaption><b>Fachada poniente</b><span>Vista desde la calle, escaparates y acceso</span></figcaption></figure>
+      <figure><a href="img/renders/r2.jpg" data-t="Esquina norponiente"><img src="img/renders/r2_m.jpg" alt="Esquina norponiente" loading="lazy"></a><figcaption><b>Esquina norponiente</b><span>El enebro-maniquí con tronco de aguja</span></figcaption></figure>
+      <figure><a href="img/renders/r3.jpg" data-t="Planta baja · boutique de damas"><img src="img/renders/r3_m.jpg" alt="Planta baja · boutique de damas" loading="lazy"></a><figcaption><b>Planta baja · boutique de damas</b><span>Escaparates, mostradores y probadores</span></figcaption></figure>
+      <figure><a href="img/renders/r4.jpg" data-t="Planta baja · vestíbulo y escalera"><img src="img/renders/r4_m.jpg" alt="Planta baja · vestíbulo y escalera" loading="lazy"></a><figcaption><b>Planta baja · vestíbulo y escalera</b><span>Escalera principal y exhibición</span></figcaption></figure>
+      <figure><a href="img/renders/r5.jpg" data-t="Planta alta · boutique de damas"><img src="img/renders/r5_m.jpg" alt="Planta alta · boutique de damas" loading="lazy"></a><figcaption><b>Planta alta · boutique de damas</b><span>Adultos, damas</span></figcaption></figure>
+      <figure><a href="img/renders/r6.jpg" data-t="Planta alta · lounge y sala VIP"><img src="img/renders/r6_m.jpg" alt="Planta alta · lounge y sala VIP" loading="lazy"></a><figcaption><b>Planta alta · lounge y sala VIP</b><span>Lounge, café y sala de pruebas</span></figcaption></figure>
+      <figure><a href="img/renders/r7.jpg" data-t="Planta alta · atención especializada"><img src="img/renders/r7_m.jpg" alt="Planta alta · atención especializada" loading="lazy"></a><figcaption><b>Planta alta · atención especializada</b><span>Sastrería a la medida</span></figcaption></figure></div>
+    <p class="nota">Imágenes del modelo 3D (Blender). Toca una para verla en grande.</p>
+  </section>
+  <div id="vr"><button aria-label="Cerrar">×</button><img alt=""><p></p></div>
+  <script>
+  (function(){var v=document.getElementById("vr"),i=v.querySelector("img"),p=v.querySelector("p");
+  document.querySelectorAll("#renders a").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();i.src=a.href;p.textContent=a.dataset.t;v.classList.add("on")})});
+  v.addEventListener("click",function(){v.classList.remove("on")});document.addEventListener("keydown",function(e){if(e.key==="Escape")v.classList.remove("on")})})();
+  </script>
   <section id="video">
     <h2>Video del proyecto</h2>
     <video src="video.mp4" controls preload="metadata" playsinline></video>
