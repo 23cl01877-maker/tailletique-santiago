@@ -1,0 +1,179 @@
+﻿# Tailletique Santiago: verificación normativa V2f: COREMUN 2025, accesibilidad, Centro Histórico y seguridad
+
+Fuente leída: `P:\qr\Fuentes_Legales\COREMUN_Codigo_Reglamentario_Puebla_2025-12-10.pdf` (índice por artículo en `COREMUN_articulos.json`). Solo se citan artículos leídos. Datos del proyecto: `Base_Unica_Tailletique_Santiago_V2f.xlsx`.
+
+> V2f (galería norte de 0.60 m, pasaje peatonal y jardín fuera del volumen, sobre V2d): predio de 695.85 m² (polígono del KMZ del autor, rectángulo equivalente 15.78 × 44.10 m). Misma forma en C con áreas por geometría: PB 360.1 m², PA 416.1 m², exterior 335.7 m², voladizo 55.9 m². La versión anterior (610 m²) está en `respaldo_V2a_610m2`.
+
+## Resultado
+
+| Concepto | Norma | V2d | Estado |
+|---|---|---|---|
+| COS | Art. 749: 75 % para usos distintos al habitacional. Art. 657: superficie construida en planta baja ÷ terreno | 360.1 ÷ 695.9 = **51.8 %** (con el voladizo, 59.8 %) | **Cumple** (máx. 521.9 m²) |
+| CUS | Art. 749: 1.5 veces el terreno | 776.2 ÷ 695.9 = **1.12** | **Cumple** (máx. 1043.8 m²) |
+| Cajones | Art. 955, tabla 1, y art. 963 | 8 en batería (8 estándar + 1 accesible); se requieren **8 a 16** | **Riesgo**: cumple solo el criterio de 8 |
+| Accesibles | Art. 955, nota 2: 5 % | 1 de 8 | Cumple |
+| Carga y descarga | Art. 955, nota 3: 1 por 250 m² | 3.1 → 4; hay 1 bahía | **Déficit** |
+| Bicicletas | Art. 955, tabla 1 | 8 (1/100 m²) | Por definir en proyecto |
+
+## Estacionamiento (art. 955, tabla 1, sobre 776 m² construidos)
+
+| Giro de la tabla | Transporte público a menos de 500 m | A más de 500 m |
+|---|---|---|
+| Comercio de mercancías y víveres | 1/100 → **8** | 1/50 → **16** |
+| Comercio departamental | 1/80 → **10** | 1/60 → **13** |
+| Oficinas particulares comerciales | 1/80 → 10 | 1/60 → 13 |
+
+- El Libro usaba 1 cajón por 30 o 40 m². Esos factores **no aparecen** en el art. 955 del COREMUN 2025 y se sustituyeron.
+- Con 8 cajones solo se cumple el criterio más favorable (8); los demás piden 10 a 16.
+- Si el predio está en el Centro Histórico, el art. 961 cambia la regla para comercio y servicios nuevos: categorías 1, 2 y 4 sin obligación de cajones; categoría 3, máximo 3; categoría 5, los que requiera el proyecto. Falta la categoría del inmueble.
+- Medidas del cajón accesible: el MTA 4.1.5.2 pide 3.8 × 5.5 m como mínimo y V2d usa 3.8 × 5.5 m (cumple). El art. 960 cita 3.6 × 6.2 m solo para hospitales y hoteles.
+- Los cajones abren directo a la calle poniente sin carril interior; no se verificó que el COREMUN permita la salida en reversa.
+
+## Riesgos si el predio está en el Centro Histórico, Áreas Patrimoniales o Monumentos (art. 764)
+
+- II.q: no se autorizan nuevos volados, marquesinas o toldos fijos en planta baja. El voladizo de V2f (0.60 m al norte, 2.50 m sobre el pasaje y 1.50 m al poniente) queda dentro del lote: la planta alta llega al paño del lindero norte y la planta baja se retrae 0.60 m al norte y 7.00 m en la garganta; los brazos de la C sí quedan al paño poniente.
+- I.c: las nuevas construcciones conservan el paño de la fachada, sin espacios libres entre colindantes.
+- II.j: un solo portón de acceso vehicular de hasta 2.80 m; la batería abierta a la calle (24.8 m) no cabe en esa regla.
+- II.s y II.e: instalaciones ocultas desde cualquier ángulo y cubiertas planas con pendiente menor de 5 %; hay que comprobar la visibilidad de paneles y condensadoras con el pretil.
+- II.f: el COS se rige por el Programa Parcial del Centro Histórico, ya leído: 75 % para predios de 501 a 1000 m² (ver la sección del Centro Histórico).
+- Art. 751 permite subir el COS hasta 100 % con pago de derechos.
+
+## Accesibilidad: LGIPD, Manual Técnico de Accesibilidad y NTDeIU
+
+Fuentes leídas, en `P:\qr\Fuentes_Legales\`:
+- `LGIPD_Ley_General_Inclusion_Personas_Discapacidad.pdf` (DOF 14-06-2024): arts. 1, 2, 5, 11, 16, 17 y 60.
+- `Manual_Tecnico_Accesibilidad_Construcciones_Puebla.pdf` (MTA; P.O. 30-09-2011, última reforma P.O. 20-03-2013): puntos 2, 4, 5 y 6.
+- `NTDeIU_Norma_Tecnica_Imagen_Urbana_Puebla.pdf` (reformas 2017 y 2018): puntos 1.1 a 1.5, 2.1.3.1 y 2.1.4.
+
+**Alcance.** La LGIPD exige accesibilidad obligatoria en instalaciones públicas o privadas (art. 16) y considera discriminación la denegación de ajustes razonables (art. 2 XIV), pero no fija medidas. Las medidas están en el MTA, de observancia obligatoria para toda construcción con acceso del público (puntos 1 y 2); responden el propietario y el DRO, y las sanciones van por el Capítulo 17 del COREMUN. La NTDeIU rige solo el espacio público. La vigencia del MTA posterior a 2013 no está confirmada; el COREMUN 2025 aún lo cita (arts. 480 y 1497).
+
+### Resultado de V2d (con los ajustes sobre V2c)
+
+| Aspecto | Medida del MTA | V2c | V2d | Estado |
+|---|---|---|---|---|
+| Cajón accesible (4.1.5) | Uno de cada 20; mínimo 3.8 × 5.5 m; próximo al acceso | 3.8 × 5.0 m | 3.8 × 5.5 m; la garganta pasa de 6.50 a 7.00 m; 8 cajones y acceso de 3.49 m | **Cumple** |
+| Vestidor accesible (4.2.11) | Al menos uno de 1.70 × 1.70 m, barras en dos muros y banca | 1.50 × 1.50 m | 1.70 × 1.70 m en PB-06, PB-07, PA-04 y PA-05 | **Cumple** |
+| Baño accesible (4.2.1 y 4.2.2) | En todo nivel, sin subir ni bajar; gabinete de 1.70 × 1.70 m | Sin sanitario público en PA | Sanitarios públicos en PA de 13 m² con gabinete accesible; PB-08 con gabinete de 1.70 × 1.70 m | **Cumple** |
+| Áreas de resguardo (4.2.9) | En todos los niveles, con acceso al exterior | No estaban | mínimo de 1.70 × 1.70 m (2.89 m²) en PB y 2.89 m² en PA, al poniente del núcleo, sin contacto con la fachada (el MTA 4.2.9 pide puerta de 1 m, espacio libre y señalizado, sin dar medida; se usa la maniobra de 1.70 m del propio MTA); escalera de emergencia exterior en el patio sur | **Propuesta**: validar con Protección Civil |
+| Elevador y escaleras (4.3.4 y 4.3.6.1) | La escalera no puede ser la única opción | En el programa, sin ubicar | Núcleo vertical de 22.9 m² (elevador y escalera) en PB, PA y azotea | **Cumple**; cabina por definir |
+| Galería y circulaciones (4.1.1.1 y 4.2.8.1) | Andador de 1.5 m; circulaciones de 1.2 m; descanso cada 30 m | 1.50 m | 1.50 m; tramo de la garganta de 24.8 m; pasaje de 2.50 m | **Cumple el ancho**; la galería norte de 0.60 m no es ruta accesible (la ruta es el pasaje); faltan pasamanos y borde |
+| Mostradores, puertas, entradas y señalización (4.3.7, 4.3.9, 4.3.5, 4.2.8.2) | Tramo de 0.73 a 0.78 m; claros de 0.90 m (acceso principal de 1.20 m); sin escalones; braille | Sin definir | Entrada principal poniente de 3.00 m con rampa del 6 %, acceso norte de 2.00 m y acceso de servicio de 1.20 m | **Cumple los anchos**; niveles, mostradores y braille por definir |
+| Evacuación (punto 6) | Ruta accesible señalizada y programa interno | Sin definir | Sin definir | Por definir |
+
+El cajón de 5.50 m reduce la columna de PB: PB pasa de 374.3 a 360.1 m² y PA de 443.4 a 416.1 m². La ficha de cada punto está en la hoja `normativa` (N17 a N32) de la base única.
+
+### Espacio público: NTDeIU y banqueta
+
+La NTDeIU rige las construcciones del **espacio público** (1.1); en el Centro Histórico aplica solo si no se opone a otras disposiciones (1.3).
+
+| Punto | Regla leída | Proyecto V2d | Estado |
+|---|---|---|---|
+| NTDeIU 2.1.3.1.5 Accesos vehiculares | La franja de circulación peatonal conserva nivel, ancho y tratamiento; no se rebaja ni se le hacen rampas; el desnivel se salva dentro del predio; radio de giro máximo 6.00 m | Los 8 cajones abren a la calle poniente por 24.8 m, sin carril interior | **Por verificar**: cumple si la banqueta queda a nivel y la maniobra es dentro del predio |
+| MTA 4.1.2.3 y 5.2.2.2 | Rampas en banqueta en las entradas a estacionamientos; aviso táctil antes y después | Igual | **Por verificar**: la NTDeIU, posterior, prohíbe esas rampas sobre la franja peatonal; confirmar el criterio con la Dirección |
+| NTDeIU tabla 1 | Banqueta total mínima: 2.40 m local, 2.70 m secundaria, 2.90 m primaria | Falta la clase de las calles norte y poniente | **Por verificar** |
+| NTDeIU 2.1.3.1.1 Franja de fachada | Salientes, escalones y registros: máximo 0.15 m | Escaparate PB-01, escalones y registros | **Por verificar** |
+| NTDeIU 2.1.4.1 y MTA 5.1.2 Braille | Placa de 0.20 × 0.20 m a 1.20 m de altura, a 0.30–0.50 m de la esquina; en zona de monumentos rige el INAH | Predio en esquina norponiente | Recomendación |
+
+### Otros aspectos
+
+- **Perros guía y de servicio:** LGIPD art. 16 III y COREMUN arts. 614 XIX, 615 XVI y 631 XII. Se atiende en la operación de la tienda.
+- **Trabajo:** el art. 11 I encarga a la Secretaría del Trabajo las condiciones accesibles; el taller en PA se resuelve con el elevador y el baño accesible.
+
+## Centro Histórico: Programa Parcial (PPDUCH), LOTDUS e INAH
+
+Fuentes leídas: `PPDUCH_dictamen_2017.pdf` (versión abreviada, 35 págs.), `PPDUCH_2015\Tabla de compatibilidades` y `Tabla de Criterios de Intervención Arquitectónica`, `LOTDUS_Puebla_2025-12.pdf` (arts. 4 I, 116 III y 123 a 126) y el Manual del Catálogo Nacional de Monumentos Históricos Inmuebles del INAH (índice e introducción). La versión completa del Programa (457 págs.) es casi toda gráfica y no se leyó.
+
+| Tema | Regla leída | V2d | Estado |
+|---|---|---|---|
+| COS (3.2) | Predios de 501 a 1000 m²: hasta 75 % | 360.1 m² = 51.8 % (máximo 521.9 m²) | **Cumple** |
+| CUS (3.2) | C1 volumen original; C2 y C4, 2 veces; C3 y C5, 2.5 veces; C5 sobre corredor, hasta 3 | 1.12 | **Cumple** de C2 a C5; rige también el 1.5 del COREMUN art. 749 |
+| Altura (3.2 y tabla de criterios) | Fachada no mayor que la de los colindantes históricos (decreto de 1977: 6, 8 y 11 m); hasta 15.00 m al interior si queda remetido y no se ve desde la acera opuesta; sin sombra sobre edificios históricos | Dos niveles de unos 8 m con PA al paño norte; azotea con equipos | **Por verificar**: faltan las alturas de los colindantes |
+| Uso (tabla de compatibilidades, columna Resto de la Zona de Monumentos) | Ropa y calzado: compatible en C1 a C5. Sastrerías: compatible en C4 y C5, limitada en C1 a C3. Mercerías y telas: compatible en C3 a C5 | Boutique y sastrería con taller | **Compatible si el inmueble es C4 o C5**; limitada en C1 a C3 |
+| Superficie no construida (3.2) | Áreas verdes, de preferencia con arbolado; pavimento filtrante; azoteas verdes con captación pluvial | 336 m² exteriores | Por verificar |
+| Cajones (COREMUN art. 961; LOTDUS art. 116 III) | Según la categoría; la ley estatal pide evitar la imposición innecesaria de cajones | 8 cajones | Por verificar la categoría |
+| Constancia (LOTDUS arts. 123 y 125) | Contiene alineamiento, usos, compatibilidad y valoración de inmuebles patrimoniales; vigencia la que fije la autoridad (art. 126) | Sin tramitar | **Trámite** |
+
+- **Zona del predio:** la 9 Poniente no está entre los corredores del Programa (CUAI-01 y 02, CUUMS-01 a 07); se tomó la columna Resto de la Zona de Monumentos de la tabla.
+- **Categoría:** sigue sin conocerse (C1 a C5). Un inmueble no relevante de C3 a C5 puede sustituirse con dictamen previo; con C1 a C3 relevante no cabe obra nueva.
+- **INAH:** el Manual de 2022 regula el catálogo; no trae reglas de proyecto. La autorización del INAH para obra nueva depende de la Ley Federal de Monumentos, que no está en las fuentes.
+
+## Seguridad: NOM-002-STPS-2010 y NOM-026-STPS-2008
+
+Los archivos descargados como `nom-002.pdf` y `Nom-026.pdf` son las versiones vigentes (2010 y 2008), no las de 2000 y 1998 que cita el Manual de Accesibilidad.
+
+- **NOM-002-STPS-2010:** el riesgo es ordinario con menos de 3 000 m² construidos y menos de 15 000 kg de sólidos combustibles (apéndice A). Se pide un extintor por cada 300 m² o fracción, recorrido máximo de 23 m para clase A y altura máxima de 1.50 m (7.17). PB (360 m²) necesita 2 extintores y PA (416 m²), 2, más los de taller y almacén. Hay que confirmar el inventario de telas y mercancía.
+- **NOM-026-STPS-2008:** colores y señales de seguridad; se aplica a la ruta de evacuación y al equipo contra incendio.
+
+### Resguardos y escalera de emergencia: validación documental
+
+Fuentes leídas: NOM-002-STPS-2010 (7.15 y 7.16), COREMUN (arts. 407 a 409) y Manual Técnico de Accesibilidad (4.2.9). La validación final es del dictamen de Protección Civil.
+
+| Tema | Lo que dice la fuente | Proyecto V2f | Estado |
+|---|---|---|---|
+| Resguardo en todos los niveles (MTA 4.2.9.1 a 4.2.9.5) | Céntrico, incombustible o de una hora de resistencia al fuego, sin acumulación de humo, ruta señalizada con alarmas visuales y sonoras, acceso al exterior, puerta de 1 m con cierre hermético, espacio libre y señalizado | 1.70 × 1.70 m en PB y PA, al poniente del núcleo; a 2.68 m de la fachada en PB y 4.18 m en PA | **No resuelto**: sin acceso directo al exterior |
+| Medida y capacidad del resguardo | Ni el MTA, ni el COREMUN, ni la NOM-002 la fijan | 1.70 m es la maniobra de silla del propio MTA (criterio del autor) | **Sin norma**: lo define Protección Civil según el aforo |
+| Distancia de recorrido (NOM-002 7.15 d) | Máximo 40 m hasta la ruta de evacuación; si no, 3 minutos | El punto más alejado de PA queda a 19 m en línea recta de la escalera más cercana | **Cumple en línea recta**; falta medir el recorrido real |
+| Elevador (NOM-002 7.15 f) | No es ruta de evacuación ni se usa en incendio | El núcleo tiene elevador y escalera; quien no puede bajar espera en el resguardo | **Congruente** |
+| Escalera exterior de emergencia (NOM-002 7.15 h) | En obra nueva, ventanas, fachadas de vidrio o aberturas de su recorrido no deben ser riesgo | Escalera abierta de servicio y emergencia de 4.50 × 2.50 m (dos tramos en U apilados, hasta la azotea), adosada a la fachada sur junto al lindero oriente | **Por verificar**: 4.50 m de fachada sur sin vidrio ni aberturas desprotegidas |
+| Salidas de emergencia (NOM-002 7.16) | Comunican a un descanso; puertas abren en el sentido del flujo, con empuje simple, sin candados | Por definir en el proyecto ejecutivo | **Por definir** |
+| Sitio público (COREMUN 407 a 409) | Los comercios deben tener extintores, agua contra incendio, alarmas y salidas, rampas, pasillos y escaleras de emergencia, y lo verifica Protección Civil | Escalera exterior y resguardos propuestos | **Por verificar** con Protección Civil |
+
+### Altura, azotea y fuentes nuevas
+
+- **Altura:** con entrepiso de 4.0 m (dato del autor), PB y PA suman 8.0 m a la azotea y 8.90 m con un pretil de 0.90 m. Cumple el tope interior de 15.00 m del Programa Parcial. La fachada de 6, 8 u 11 m depende de la banda del predio en el decreto de 1977 (no leído): 8.0 m cumple en las bandas de 8 y 11 m, y no en la de 6 m.
+- **Ley Federal sobre Monumentos (DOF 14-11-2025), leída:** art. 43, en las zonas de monumentos los Institutos autorizan previamente las obras; art. 6, los propietarios de inmuebles colindantes a un monumento que construyan, excaven o cimenten necesitan permiso del Instituto. El Reglamento no está en las fuentes.
+- **Extintores (COREMUN art. 412 a):** en cada piso, polvo químico seco ABC de al menos 6 kg, a no más de 30 m uno de otro y a máximo 1.60 m; aplica el más estricto con la NOM-002 (1.50 m).
+- **Cisterna contra incendio (art. 412 b):** exigida solo a edificios de cuatro o más niveles o de más de 2 000 m² en un solo cuerpo; el proyecto tiene dos niveles y 776 m², por lo que no aplica.
+- **NOM-026-STPS-2008, leída:** verde para salidas, rutas de evacuación, zonas de seguridad y lugares de reunión; rojo para equipo contra incendio; azul para obligación; iluminación de al menos 50 lx en la señal (8.6).
+
+### Revisiones de fuentes: Manual, OCR y Reglamento de la Ley Federal
+
+- **Vigencia del Manual Técnico de Accesibilidad:** su última reforma localizada es del P.O. 20-03-2013 (portal memorias.pueblacapital.gob.mx). El COREMUN del 10-12-2025 lo sigue citando en los arts. 480, 1497 y 1543, y la Ley de Construcciones (2024) no trata la accesibilidad. No encontré reforma ni reglamento municipal posterior. Se toma como **vigente por remisión del COREMUN**, sin confirmación oficial; falta la consulta por escrito a la Dirección de Desarrollo Urbano.
+- **OCR del Programa Parcial (P.O. 23-10-2015):** se repitió con Tesseract 5.4 en español a 300 dpi y se comparó con el texto limpio de 35 págs.: el OCR de Windows cubre 99.2 % de sus palabras y el de Tesseract, 96.9 %. Las cifras que usa el proyecto (COS 80, 75 y 50 %, CUS, 15.00 m) coinciden en las dos versiones y con el texto limpio. No se revisó línea por línea; solo se cita lo contrastado.
+- **Reglamento de la Ley Federal sobre Monumentos (DOF 03-12-2020):** art. 42, toda obra en zona o monumento requiere autorización previa del Instituto, con planos y especificaciones, estado actual y colindancias, aceptación de inspecciones y, a su juicio, fianza; art. 43, plazo de 30 días hábiles y pago de derechos; art. 44, las obras en predios colindantes a un monumento requieren permiso previo y dictamen de perito autorizado; art. 46, la obra sin autorización se suspende con sellos.
+
+### Rampa, cisterna, cajones y premisas (V2e9)
+
+- **Rampa peatonal del acceso principal (MTA 4.3.10):** pendiente recomendada del 6 % y máxima del 8 %; máximo de 6 m entre descansos; pasamanos a 0.75 y 0.90 m con 0.30 m de prolongación; borde de 5 × 5 cm; sin obstáculos al inicio y al final. El proyecto: rampa de 5.0 m de largo y 3.0 m de ancho al 6 % para un desnivel **supuesto** de 0.30 m, dentro del predio como pide la NTDeIU 2.1.3.1.5. **Por confirmar:** el desnivel real con la banqueta; el largo cambia en proporción. Un acceso con 0.15 m de desnivel necesitaría 2.5 m de rampa.
+- **Cisterna bajo la escalera de servicio (decisión del autor):** 18.8 m³ calculados con la dotación del Libro, 19 m³ redondeados, en una huella neta de 8.61 m² (4.10 × 2.10 m); tirante de 2.21 m y profundidad interior de 2.51 m con 0.30 m de bordo libre (supuesto). La dotación es del Libro y no está verificada. **Por definir:** cálculo estructural (la escalera descansa en la losa de la cisterna), registro, bomba y distancia a la colindancia oriente.
+- **Cajones en batería: POR CONFIRMAR** (decisión del autor). La salida en reversa a la calle y el número de cajones dependen de Movilidad y del estudio de impacto vial.
+- **Premisas del autor que se repiten en los reportes:** (1) se acepta el límite de 15 000 kg de sólidos combustibles de la NOM-002 (riesgo ordinario); (2) los permisos están en trámite y se asume que se aprueban; (3) entrepiso de 4.0 m; (4) la ruta de evacuación se define al final del proyecto.
+
+### Cambios de V2f (pedidos por el autor, 2026-12-02)
+
+- **Brazo sur:** crece 2.50 m sobre el antiguo cajón 1, en PB y PA; quedan 8 cajones.
+- **Esquinas curvas:** radio de 2.00 m; la inferior de la cabeza norte quedó en 1.00 m por falta de tramo recto. El acristalamiento y la estructura en curva no se han verificado.
+- **Núcleo y sanitarios:** contra el muro oriente, sanitarios al sur del núcleo.
+- **Escalera exterior:** girada 90° y adosada a 4.50 m de la fachada sur. Por NOM-002 7.15 h ese tramo no debe tener vidrio ni aberturas que representen un riesgo.
+- **Resguardo:** queda a 2.68 m de la fachada en PB y 4.18 m en PA. El «acceso al exterior» del MTA 4.2.9 **no está resuelto**.
+- **Superficies:** PB 360.1 m² (COS 0.52), PA 416.1 m², CUS 1.12; 36 módulos con pasillo de 0.90 m.
+
+### Cambios de V2e (pedidos por el autor, 2026-11-26)
+
+- **Galería norte de 0.60 m:** menor que el andador de 1.50 m del MTA 4.1.1.1, por lo que no se cuenta como ruta accesible; es una franja de servicio bajo el voladizo.
+- **Pasaje peatonal de 2.50 m** (mínimo 2.00 m, hasta 3.00 m): baja desde la calle norte y se une con la galería poniente de 1.50 m, por lo que forma una ruta continua hacia los cajones. Supera 1.50 m (MTA 4.1.1.1) y 1.20 m (4.2.8.1). En PA es voladizo.
+- **El brazo norte de la C desaparece** en PB y PA; su lugar (4.5 × 5.5 m) lo ocupa el jardín con el árbol-aguja.
+- **Jardín de 4.50 × 3.00 m en la esquina norponiente, a cielo abierto:** el árbol queda fuera del volumen y la PA termina en el jardín. El árbol es la «aguja» de la máquina de coser.
+- **Accesos (decisión del autor):** la **entrada principal** es por el poniente (u = 7.00 m, **3.00 m**), a la que lleva el acceso peatonal de 3.49 m entre los cajones, con una **rampa del 6 % de 5.0 m de largo y 3.00 m de ancho** dentro del predio. El de la fachada norte, al centro de la galería (u = 10.14 m), mide **2.00 m**. El del sur (1.20 m) es **de servicio** (personal y mantenimiento), junto a la escalera de servicio y emergencia.
+- **Núcleo sin cubo en azotea (V2e8):** el elevador y la escalera terminan en PA, con un tragaluz de 2.0 × 2.0 m. La azotea recupera unos 23 m² y la escalera exterior de servicio llega hasta ella; los equipos pesados suben por grúa o polipasto. Entrepisos de 4.0 m (dato del autor): 24 contrahuellas de 0.167 m y huella de 0.28 m por nivel, con tramos de 1.20 m; 2 × 16.7 + 28 = 61.3 cm, que cumple el art. 936 del COREMUN (huella mínima de 25 cm, peralte máximo de 18 cm, suma entre 61 y 65 cm, ancho mínimo de 90 cm). Trabajos en altura (NOM-009-STPS-2011, 4.33 y 7.1): bordes de azotea y aberturas, como el tragaluz, llevan barreras fijas, protecciones laterales o redes. COREMUN art. 941: barandal de al menos 0.90 m y sin paso de una esfera de 12 cm. En el Centro Histórico, COREMUN arts. 762 y 764 II e) piden azoteas planas con pretil recto y horizontal y admiten cúpulas y bóvedas; la Dirección autoriza.
+- **Sanitarios alineados con el núcleo:** los de PB y PA ocupan el mismo trazo, al sur del núcleo y con sus mismos bordes oriente y poniente (11.38 a 15.78 m), de modo que comparten ducto de instalaciones.
+- **Superficies:** PB 360.1 m² (COS 0.52), PA 416.1 m², voladizo 55.9 m², CUS 1.12. Siguen cumpliendo el COS y el CUS del Programa Parcial.
+- **Por verificar:** la franja de 0.60 m y el pasaje dan al frente de la calle norte; falta la clase de calle (NTDeIU tabla 1) y la autorización del INAH para el voladizo.
+
+**Conclusión.** V2d resolvió los tres incumplimientos del Manual (cajón accesible, vestidor accesible y sanitario accesible en PA) y propone núcleo vertical, resguardos y escalera de emergencia, que hay que validar con Protección Civil. El COS y el CUS cumplen con el Programa Parcial. Quedan por verificar la categoría del inmueble, las alturas de los colindantes, la banqueta y la autorización del INAH.
+
+## No verificado en las fuentes disponibles
+
+- Dotación de agua (6 L/m²/día, 100 L por empleado, 5 L/m²/día de riego) y los 3 días de reserva de cisterna: no figuran en el COREMUN ni en la Ley de Construcciones. Son valores del Libro. Con 776 m² construidos resultan 6,281 L/día y 18.8 m³ de cisterna.
+- Dimensión del cajón estándar (2.50 × 5.00 m): criterio de proyecto.
+- Galería de 1.50 m para dos personas: criterio de proyecto, sin artículo verificado.
+
+## Fotovoltaico
+
+- PVGIS (base PVGIS-NSRDB, Puebla 19.0476, -98.2132, 19° de inclinación, pérdidas totales 23.15 %): **24.75 kWp producen 42,847 kWh/año (117.4 kWh/día)** con la orientación real del campo; el eje del terreno está a 28.1° del norte, así que el «sur» del proyecto mira al rumbo 208° (PVGIS usó aspecto +28°). Con orientación sur exacta serían 43,784 kWh/año (+2.2 %).
+- El Libro daba 106.9 kWh/día (HSP 5.4, PR 0.8): -8.9 % respecto a PVGIS.
+- Trazo en la azotea (campo de 211 m², proporción 190/375 del Libro): con filas de paso 2.83 m y pasillo perimetral de 0.90 m caben **36 módulos (19.8 kWp)**; con 0.60 m caben **43 (23.7 kWp)**. El Libro consideraba 45 (24.75 kWp).
+- Es generación distribuida (menor de 0.7 MW, Ley del Sector Eléctrico, DOF 18-03-2025). Ver `Celdas_Solares\Celdas solares en la arquitectura.docx`.
+
+---
+<sub>Autoría: Ramón Cisneros Montero (mat. 23CL01877), Arquitectura, IEDEP; profesor Alejandro Morales Macias. Elaboración propia, diciembre 2026. Fuentes: COREMUN 2025; LGIPD (DOF 14-06-2024); NTDeIU Puebla; Manual Técnico de Accesibilidad de Puebla; Programa Parcial del Centro Histórico; LOTDUS Puebla; NOM-002-STPS-2010; NOM-026-STPS-2008; PVGIS (JRC, Comisión Europea); NASA POWER; Libro Maestro del autor; KMZ del autor.</sub>

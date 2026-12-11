@@ -1,0 +1,98 @@
+﻿# Pendientes del proyecto Tailletique Santiago V2f (al 2026-12-02)
+
+## H. Nuevos con V2f (leer primero; prevalecen sobre lo que sigue)
+1. **[ABIERTO] Resguardo sin acceso al exterior:** quedó a 2.68 m de la fachada en PB y 4.18 m en PA (MTA 4.2.9). Rediseñar o validar con Protección Civil.
+2. **[ABIERTO] Escalera exterior adosada a 4.50 m de la fachada sur:** ese tramo no debe tener vidrio ni aberturas desprotegidas (NOM-002 7.15 h).
+3. **[ABIERTO] Semicírculo del voladizo hacia el jardín:** falta definir ubicación y alcance.
+4. **[ABIERTO] Iluminación natural:** sin cálculo para la fachada acristalada.
+5. **[ABIERTO] Esquinas curvas:** acristalamiento y estructura sin verificar; la inferior de la cabeza norte quedó en R 1.00 m.
+6. **[ABIERTO] Cortes y fachadas.**
+7. Datos vigentes: PB 360.1 m², PA 416.1 m², 8 cajones, 36 módulos (pasillo 0.90 m). Donde abajo diga 38 módulos o resguardo junto a la fachada, rige este apartado.
+
+---
+## Historial (lista V2e)
+
+Leyenda: **[CERRADO]** atendido con fuentes leídas; **[PARCIAL]** avanzado, falta un dato; **[ABIERTO]** depende de la autoridad o del autor.
+
+Autoría: Ramón Cisneros Montero, mat. 23CL01877, Arquitectura, IEDEP. De mi autoría.
+
+## A. Datos que faltan (dependen del trámite o de la autoridad)
+1. **Categoría del inmueble (C1 a C5) del PPDUCH:** sale de la constancia de alineamiento y uso de suelo (LOTDUS arts. 123 a 126). Define CUS, altura y compatibilidad.
+2. **Alturas de los colindantes y plano de alturas del decreto de 1977:** sin ellos no se verifica la altura de fachada (6/8/11 m; interior remetido hasta 15 m).
+3. **[CERRADO] Ley Federal sobre Monumentos y su Reglamento:** descargados y leídos (Ley arts. 6, 42 y 43; Reglamento arts. 42 a 44 y 46). Toda obra en zona de monumentos requiere autorización previa del INAH, con planos, estado actual y colindancias; la resuelve en 30 días hábiles; los colindantes de un monumento necesitan permiso y dictamen de perito. Falta hacer la solicitud.
+4. **Clase de las calles norte y poniente (9 Poniente y 17 Sur):** para comparar la banqueta con la tabla 1 de la NTDeIU (2.40 / 2.70 / 2.90 m).
+5. **Conflicto MTA 4.1.2.3 (rampas en accesos de estacionamiento) contra NTDeIU 2.1.3.1.5 (sin rampas sobre la franja peatonal):** definir criterio con la autoridad.
+6. **[PARCIAL] Vigencia del Manual Técnico de Accesibilidad:** última reforma localizada P.O. 20-03-2013; el COREMUN del 10-12-2025 lo sigue citando (arts. 480, 1497 y 1543) y la Ley de Construcciones 2024 no trata la accesibilidad; no hallé reforma ni reglamento posterior. Se toma como vigente por remisión del COREMUN. Falta la confirmación por escrito de la Dirección de Desarrollo Urbano.
+7. **[PARCIAL] Dotación de agua y cisterna:** el COREMUN no da dotación por uso en los artículos leídos; la cisterna contra incendio (art. 412 b) no aplica (menos de 4 niveles y de 2 000 m²). La cisterna de servicio sigue con la dotación del Libro.
+8. **Maniobra de los cajones en reversa hacia la calle:** sin verificar.
+9. **Columna «Resto Z.M.» de la tabla de compatibilidades del PPDUCH:** supuesta, por confirmar con la constancia.
+10. **TAREA: validar con Protección Civil y Bomberos.** La validación documental ya está en `Verificacion_COREMUN_V2.md` (NOM-002-STPS-2010 7.15 y 7.16, COREMUN 407 a 409, MTA 4.2.9). Falta el dictamen sobre: capacidad y medida del resguardo (ninguna norma leída la fija), acceso al exterior del resguardo de PA (a 1.5 m de la fachada), número de salidas de PA, escalera exterior sin aberturas en su recorrido, recorrido real hasta 40 m y puertas de emergencia.
+
+## B. Revisiones propias
+11. **[CERRADO] OCR del Programa Parcial:** repetido con Tesseract 5.4 (español, 300 dpi) y comparado con el texto limpio: 99.2 % (Windows) y 96.9 % (Tesseract) de las palabras; las cifras clave coinciden. Solo se cita lo contrastado.
+12. **[CERRADO] NOM-026-STPS-2008:** leída (colores, formas, 5.4, 8.4 y 8.6); quedó en la fila N40. Falta diseñar la señalización del proyecto.
+13. PPDUCH completo (457 págs.) y anexos INAH: no usados en el diseño.
+
+## C. Cambios de diseño pedidos (2026-11-26), APLICADOS en V2e (jardín en la esquina norponiente; árbol fuera del volumen)
+14. **Galería norte de solo 0.60 m** (hoy G = 1.50 m).
+15. **Espacio peatonal entre el jardín y la boutique de 2.00 m como mínimo, hasta 3.00 m.**
+16. **En planta alta ese espacio peatonal queda bajo voladizo** (la PA lo cubre).
+17. **El jardín tiene un árbol que representa la aguja de la máquina de coser;** por eso el límite de la planta alta es también el jardín (la PA llega hasta el jardín).
+18. Revisar con estos cambios: COS/CUS, cajones, número de módulos solares y la verificación MTA/NTDeIU.
+
+## D. Por verificar tras V2e
+19. Franja de 0.60 m y pasaje de 2.50 m dan a la calle norte: falta la clase de calle (NTDeIU tabla 1) y la autorización del INAH para el voladizo.
+20. **[CERRADO]** Con la desaparición del brazo norte, el pasaje corre junto a la fachada poniente de la columna; los accesos son el principal (poniente), el de servicio (sur) y el norte al centro de la galería.
+21. Decidido por el autor: el lugar del brazo norte queda como jardín (4.5 × 5.5 m, con el árbol-aguja), a cielo abierto y sin construcción.
+22. Accesos: entrada principal por el poniente (1.20 m, tras el acceso peatonal entre cajones), acceso sur de servicio y acceso norte al centro de la galería. Falta definir anchos finales y control de acceso.
+23. Sanitarios de PB y PA alineados con el núcleo (mismo trazo, ducto compartido). Falta reubicar en la base única la partida PB-08 (sanitarios de servicio), que antes estaba en el brazo sur.
+24. **[PARCIAL]** V2e8: núcleo con tragaluz de 2 × 2 m y escalera exterior hasta la azotea. Altura de entrepiso confirmada por el autor: 4.0 m (8.0 m a la azotea). Atendido: NOM-009-STPS-2011 (4.33 y 7.1) y COREMUN arts. 936, 941 y 974; la escalera cumple el art. 936 (2 × 16.7 + 28 = 61.3 cm). Falta el detalle de barandales y brocal del tragaluz, línea de vida o red, vidrio de control solar y la capacidad estructural para equipos.
+
+## E. Lo que sigue abierto y no puedo resolver con las fuentes
+- Puntos 1, 2, 4, 9 y 19: dependen de la constancia de uso de suelo y alineamiento, del decreto de 1977 y de la clase de calle (trámite o consulta a la autoridad).
+- Punto 5: criterio de la autoridad entre el MTA y la NTDeIU.
+- Punto 6: confirmación oficial de la vigencia del MTA.
+- Punto 8: el COREMUN no da regla de maniobra de cajones en batería hacia la calle en los artículos leídos; criterio de Movilidad.
+- Punto 10: dictamen de Protección Civil y Bomberos.
+- Punto 13: PPDUCH completo y anexos INAH.
+- Altura de colindantes: la altura de 8.0 m cumple en las bandas de 8 y 11 m del decreto y no en la de 6 m.
+
+## F. Permisos y trámites: EN TRÁMITE (el autor indica que se están tramitando y que serán aprobados; se dejan como pendientes)
+- Constancia de alineamiento y uso de suelo: define la categoría C1 a C5, la columna de compatibilidades, el CUS y la altura (puntos 1 y 9).
+- Autorización del INAH para obra nueva y voladizo, con permiso de colindancias (punto 3 y 19; Reglamento art. 42).
+- Decreto de 1977 con el plano de alturas y alturas de los colindantes (punto 2).
+- Clase de las calles norte y poniente para la banqueta (punto 4).
+- Dictamen de Protección Civil y Bomberos (punto 10).
+- Confirmación por escrito de la vigencia del Manual de Accesibilidad (punto 6).
+- Permiso de generación distribuida con CFE (P08 de la base única).
+- Hipótesis de trabajo: todos se aprueban sin cambiar el diseño; si alguno cambia las alturas, la categoría o la ruta de evacuación, hay que rehacer la verificación.
+
+## G. Pendientes técnicos que dependen del autor y del proyecto (no son permisos)
+
+### Premisas aceptadas por el autor (26-nov-2026), que se repiten en los reportes e informes
+- **Mercancía:** se acepta el límite de 15 000 kg de sólidos combustibles de la NOM-002-STPS-2010 (riesgo ordinario) y se tiene presente en reportes e informes; si el inventario lo supera, el riesgo pasa a alto.
+- **Permisos:** en trámite y asumidos aprobados.
+- **Entrepiso:** 4.0 m (8.0 m a la azotea).
+- **Accesos:** entrada principal por el poniente de 3.00 m con rampa; acceso norte de 2.00 m; acceso sur de servicio de 1.20 m.
+- **Cisterna:** bajo la escalera de servicio.
+- **Ruta de evacuación:** se define al final del proyecto.
+
+### Por confirmar
+- **Cajones en batería (POR CONFIRMAR):** salida en reversa a la calle y número de cajones, con Movilidad y el estudio de impacto vial (art. 961 del COREMUN).
+- **Desnivel banqueta-PB:** se supone 0.30 m; define la rampa del acceso principal (6 %: 5.0 m) y las rampas de los accesos norte y sur.
+
+### Azotea: qué hay que definir, en concreto
+1. **Protección del borde:** pretil o barandal de al menos 0.90 m en todo el perímetro (COREMUN art. 941; NOM-009-STPS-2011, 7.1). En el Centro Histórico el pretil debe ser recto y horizontal (COREMUN arts. 762 y 764).
+2. **Tragaluz de 2 × 2 m sobre el núcleo:** es una abertura en la losa y cuenta como riesgo de caída (NOM-009, 4.33). Definir la protección fija (barandal o rejilla resistente), el brocal contra el agua, el vidrio de control solar y si abre para extraer humo.
+3. **Línea de vida o red:** para quien camine por la azotea a dar mantenimiento a módulos y condensadoras (NOM-009, 7.1 y capítulo 8).
+4. **Cargas de los equipos:** peso de condensadoras VRF, hidroneumático y 38 módulos, definidos en los planos (COREMUN art. 974).
+5. **Izaje:** punto y capacidad de la grúa o el polipasto en la fachada sur para subir equipos, porque el elevador ya no llega.
+
+### Cisterna
+- Cálculo estructural de la escalera de servicio apoyada en la losa de la cisterna; registro, bomba y distancia a la colindancia oriente. Dotación de agua: valores del Libro, no verificados.
+
+### Otros
+- Anchos definitivos y control de los accesos; hojas dobles o múltiples en las puertas de 3.00 y 2.00 m.
+- Recorrido real de evacuación hasta 40 m, puertas de emergencia, ubicación de extintores y señalización: **se definen al final** (la ruta de evacuación está diferida por el autor).
+- Libro Maestro: **actualizado a V2e** en `Libro Maestro Unificado V2e (695.85 m²).xlsx`; el original de 610 m² no se modificó.
+- Planos arquitectónicos: el plano actual es zonificación esquemática; faltan plantas acotadas, cortes y fachadas.
