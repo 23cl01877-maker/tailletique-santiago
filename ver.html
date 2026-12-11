@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visor · Tailletique Santiago</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #e9e4da; font: 14px "Segoe UI", system-ui, sans-serif; }
+  #lienzo { position: absolute; inset: 0; overflow: auto; cursor: grab; }
+  #lienzo.arrastra { cursor: grabbing; user-select: none; }
+  #lienzo > svg { display: block; margin: 0 auto; background: #fff; }
+  #lienzo a { cursor: pointer; }
+  .zoom { position: fixed; right: 14px; bottom: 14px; display: flex; gap: 6px; }
+  .zoom button { font: inherit; font-size: 17px; min-width: 40px; height: 40px; padding: 0 10px; border: 0; border-radius: 10px; background: #4a1626; color: #fff; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
+  #aviso { position: absolute; top: 40%; width: 100%; text-align: center; color: #4a1626; }
+</style>
+</head>
+<body>
+<div id="lienzo"></div>
+<div id="aviso">Cargando…</div>
+<div class="zoom"><button id="menos" title="Alejar">−</button><button id="ajustar">Ajustar</button><button id="mas" title="Acercar">+</button></div>
+<script>
+const lienzo = document.getElementById('lienzo'), aviso = document.getElementById('aviso');
+const f = new URLSearchParams(location.search).get('f') || '';
+let svg, ancho, alto, base = 1, z = 1;
+
+function pinta(nuevo, px = lienzo.clientWidth / 2, py = lienzo.clientHeight / 2) {
+  nuevo = Math.min(Math.max(nuevo, 0.5), 20);
+  const r = svg.getBoundingClientRect(), caja = lienzo.getBoundingClientRect();
+  const fx = (px + caja.left - r.left) / r.width, fy = (py + caja.top - r.top) / r.height;   // punto que se queda quieto
+  z = nuevo;
+  svg.style.width = ancho * base * z + 'px';
+  svg.style.height = alto * base * z + 'px';
+  const s = svg.getBoundingClientRect();
+  lienzo.scrollLeft += s.left + fx * s.width - (caja.left + px);
+  lienzo.scrollTop += s.top + fy * s.height - (caja.top + py);
+}
+function ajustar() {
+  base = Math.min(lienzo.clientWidth / ancho, lienzo.clientHeight / alto);
+  pinta(1);
+}
+
+// solo archivos SVG de la carpeta docs de este mismo sitio
+if (!/^docs\/[\w\-./]+\.svg$/i.test(f) || f.includes('..')) {
+  aviso.textContent = 'Archivo no válido.';
+} else {
+  fetch(f).then(r => { if (!r.ok) throw 0; return r.text(); }).then(t => {
+    lienzo.innerHTML = t.slice(t.indexOf('<svg'));
+    svg = lienzo.querySelector('svg');
+    const vb = svg.viewBox.baseVal;
+    ancho = vb && vb.width ? vb.width : parseFloat(svg.getAttribute('width')) || 1000;
+    alto = vb && vb.height ? vb.height : parseFloat(svg.getAttribute('height')) || 700;
+    if (!(vb && vb.width)) svg.setAttribute('viewBox', `0 0 ${ancho} ${alto}`);
+    svg.querySelectorAll('a').forEach(a => { a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener'); });
+    aviso.remove();
+    ajustar();
+  }).catch(() => aviso.textContent = 'No se pudo abrir el archivo.');
+}
+
+document.getElementById('mas').onclick = () => svg && pinta(z * 1.4);
+document.getElementById('menos').onclick = () => svg && pinta(z / 1.4);
+document.getElementById('ajustar').onclick = () => svg && ajustar();
+lienzo.addEventListener('wheel', e => {
+  if (!svg) return;
+  e.preventDefault();
+  pinta(z * (e.deltaY < 0 ? 1.2 : 1 / 1.2), e.clientX, e.clientY);
+}, { passive: false });
+
+// arrastrar con el ratón (en pantallas táctiles se desliza con el dedo)
+let ini = null, movido = false;
+lienzo.addEventListener('pointerdown', e => {
+  if (e.pointerType !== 'mouse' || e.button) return;
+  ini = { x: e.clientX, y: e.clientY, l: lienzo.scrollLeft, t: lienzo.scrollTop };
+  movido = false;
+});
+window.addEventListener('pointermove', e => {
+  if (!ini) return;
+  if (Math.abs(e.clientX - ini.x) + Math.abs(e.clientY - ini.y) > 5) { movido = true; lienzo.classList.add('arrastra'); }
+  if (movido) { lienzo.scrollLeft = ini.l - (e.clientX - ini.x); lienzo.scrollTop = ini.t - (e.clientY - ini.y); }
+});
+window.addEventListener('pointerup', () => { ini = null; lienzo.classList.remove('arrastra'); });
+lienzo.addEventListener('click', e => { if (movido) { e.preventDefault(); movido = false; } }, true);
+lienzo.addEventListener('dragstart', e => e.preventDefault());
+</script>
+</body>
+</html>
